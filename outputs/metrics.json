@@ -1,0 +1,33 @@
+{
+  "rows": 41188,
+  "overall_subscription_rate_pct": 11.27,
+  "best_model": "Logistic Regression",
+  "top_20pct_capture_pct": 64.8,
+  "top_decile_lift": 4.542,
+  "models": {
+    "Logistic Regression": {
+      "cv_roc_auc": 0.7878,
+      "holdout_roc_auc": 0.8047,
+      "holdout_pr_auc": 0.463
+    },
+    "Decision Tree (depth 5)": {
+      "cv_roc_auc": 0.778,
+      "holdout_roc_auc": 0.797,
+      "holdout_pr_auc": 0.4358
+    }
+  },
+  "top_positive_drivers": {
+    "c__month_dec": 0.424,
+    "c__month_aug": 0.4514,
+    "n__euribor3m": 0.542,
+    "n__cons.price.idx": 1.0357,
+    "c__month_mar": 1.2789
+  },
+  "top_negative_drivers": {
+    "n__emp.var.rate": -2.1859,
+    "c__month_jun": -0.7661,
+    "c__month_may": -0.6471,
+    "c__month_nov": -0.5822,
+    "c__contact_telephone": -0.3131
+  }
+}
